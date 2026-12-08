@@ -473,8 +473,10 @@
 Подходят: 10, 11, 12 и 09b/09c (те же «настроения нет», что уже вышли как 09 с хомяком).
 
 План, 19:30 МСК, каждый после «да» Стивена в этот день; подписи — в разделах выше (Instagram / Threads):
-1. вт 8.12 · videos/10-napisal-udalil-real-music.mp4
-2. ср 9.12 · videos/11-ded-moroz-real-music.mp4
-3. чт 10.12 · videos/12-skuchayu-real-music.mp4
+1. вт 8.12 · from-your-sources/10-napisal-udalil-real-music.mp4
+2. ср 9.12 · from-your-sources/11-ded-moroz-real-music.mp4
+3. чт 10.12 · from-your-sources/12-skuchayu-real-music.mp4
+
+Ролики на исходниках Стивена лежат в папке from-your-sources/ (09b, 09c, 10, 11, 12), версии без музыки — в from-your-sources/silent/.
 
 Хештеги для Instagram — те же, что в VK/Shorts-подписи этого ролика.
